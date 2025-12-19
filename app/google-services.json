@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "876775093453",
+    "project_id": "ananda-marga-school-10a1f",
+    "storage_bucket": "ananda-marga-school-10a1f.appspot.com"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:876775093453:android:6cf5be7a6caecb35b0a584",
+        "android_client_info": {
+          "package_name": "com.anada.marga.school.raghunathbari.android"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyCQBOBJTD3f7XUZ2CQ1wAigHGbLuwNitX4"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
